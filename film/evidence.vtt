@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.860 --> 00:00:03.692
+This handshake was recorded, byte by byte.
+
+00:00:03.960 --> 00:00:06.240
+One machine asks the other a question,
+
+00:00:06.260 --> 00:00:09.298
+in plain text: can we use TLS?
+
+00:00:09.380 --> 00:00:11.232
+The other machine never sees it.
+
+00:00:12.060 --> 00:00:14.172
+Someone in the middle answers instead.
+
+00:00:14.410 --> 00:00:16.740
+Four bytes: not available.
+
+00:00:17.260 --> 00:00:22.432
+2,272 bytes of post-quantum
+key material are never sent.
+
+00:00:22.860 --> 00:00:24.864
+And neither side sees an error.

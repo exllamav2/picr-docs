@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:00.760 --> 00:00:03.138
+It keeps its memory in a file.
+
+00:00:03.510 --> 00:00:05.684
+So I wait until it saves.
+
+00:00:06.210 --> 00:00:07.754
+And I cut the power.
+
+00:00:09.510 --> 00:00:11.588
+The old file is still there.
+
+00:00:11.910 --> 00:00:13.062
+Every byte.
+
+00:00:13.810 --> 00:00:15.534
+So I change one bit.
+
+00:00:16.410 --> 00:00:19.552
+It checks the sum, and
+refuses the whole file.
+
+00:00:20.010 --> 00:00:21.860
+But a sum is not a lock.
+
+00:00:22.060 --> 00:00:24.834
+If I can write there, I can fix the sum.
+
+00:00:25.310 --> 00:00:26.824
+So don't let me in.

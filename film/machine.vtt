@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.860 --> 00:00:03.054
+So give the machine a memory.
+
+00:00:03.360 --> 00:00:05.574
+Level zero is classical.
+
+00:00:05.660 --> 00:00:08.054
+Level three is post-quantum.
+
+00:00:08.310 --> 00:00:10.640
+When a strong handshake succeeds,
+
+00:00:10.660 --> 00:00:13.524
+the pin moves up. And it holds.
+
+00:00:14.210 --> 00:00:16.434
+Now the same attack comes back.
+
+00:00:16.560 --> 00:00:18.740
+The session is weaker than the pin.
+
+00:00:18.760 --> 00:00:20.622
+The lock does not turn.
+
+00:00:21.910 --> 00:00:24.752
+Refused, before it is ever used.
