@@ -1,4 +1,4 @@
-import{n as e,t}from"./index-CwYNWX0Y.js";var n=e(),r=t(),i=2400,a=5,o=2.6,s=7.5,c=.56,l=24,u={focus:0,part:1,none:2},d={dots:0,dashes:.45,lines:1},f={depth:0,along:1,across:2},p=[0,.75,.35],m=[[0,0,0,0],[1.9,-4.6,-.08,2.4],[-1.05,2,.12,4.1]],h=[1,.5,.55],g=Math.PI/180,_=1/(2*Math.tan(c/2)),v=`#version 300 es
+import{n as e,t}from"./index-VuI1NBfN.js";var n=e(),r=t(),i=2400,a=5,o=2.6,s=7.5,c=.56,l=24,u={focus:0,part:1,none:2},d={dots:0,dashes:.45,lines:1},f={depth:0,along:1,across:2},p=[0,.75,.35],m=[[0,0,0,0],[1.9,-4.6,-.08,2.4],[-1.05,2,.12,4.1]],h=[1,.5,.55],g=Math.PI/180,_=1/(2*Math.tan(c/2)),v=`#version 300 es
 precision highp float;
 `,y=`${v}
 
